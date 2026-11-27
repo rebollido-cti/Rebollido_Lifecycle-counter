@@ -1,27 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:gravity="center"
     android:orientation="vertical"
     android:padding="16dp">
 
     <TextView
-
-        android:id="@+id/count_text"
-        android:layout_width="wrap_content"
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="24dp"
-        android:text="Crea's Count: 0"
+        android:text="Tech Fest 2026 Registration"
         android:textSize="24sp"
         android:textStyle="bold" />
 
-    <Button
-
-        android:id="@+id/count_button"
-        android:layout_width="wrap_content"
+    <TextView
+        android:id="@+id/tvEmailLabel"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Tap me" />
+        android:layout_marginTop="16dp"
+        android:labelFor="@id/etEmail"
+        android:text="Student Email" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:hint="name@students.national-u.edu.ph"
+        android:inputType="textEmailAddress"
+        android:minHeight="48dp" />
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Register" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="" />
+
+
 </LinearLayout>
